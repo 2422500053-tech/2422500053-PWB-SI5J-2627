@@ -1,0 +1,141 @@
+:root {
+    --af-pink: #ec4899;
+    --af-pink-dark: #be185d;
+    --af-pink-soft: #fce7f3;
+    --af-bg: #fff7fb;
+    --af-text: #3b1d2e;
+    --bs-primary: #ec4899;
+    --bs-primary-rgb: 236, 72, 153;
+    --bs-link-color: #be185d;
+    --bs-link-hover-color: #ec4899;
+}
+
+body {
+    background: var(--af-bg);
+    color: var(--af-text);
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+/* ---------- Navbar ---------- */
+.af-navbar {
+    background: #fff;
+    border-bottom: 2px solid var(--af-pink-soft);
+    box-shadow: 0 2px 12px rgba(236, 72, 153, .08);
+}
+.af-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--af-pink-dark) !important;
+    letter-spacing: .5px;
+}
+.af-brand i { color: var(--af-pink); }
+.af-navbar .nav-link { color: var(--af-text); font-weight: 500; }
+.af-navbar .nav-link:hover,
+.af-navbar .nav-link.active { color: var(--af-pink); }
+.af-search {
+    border-radius: 50rem;
+    border: 1.5px solid var(--af-pink-soft);
+    background: var(--af-bg);
+    padding-left: 1rem;
+}
+.af-search:focus {
+    border-color: var(--af-pink);
+    box-shadow: 0 0 0 .2rem rgba(236, 72, 153, .15);
+}
+
+/* ---------- Tombol ---------- */
+.btn-af {
+    background: var(--af-pink);
+    border: 1.5px solid var(--af-pink);
+    color: #fff;
+    border-radius: 50rem;
+    padding: .45rem 1.2rem;
+    font-weight: 500;
+}
+.btn-af:hover { background: var(--af-pink-dark); border-color: var(--af-pink-dark); color: #fff; }
+.btn-af-outline {
+    background: transparent;
+    border: 1.5px solid var(--af-pink);
+    color: var(--af-pink-dark);
+    border-radius: 50rem;
+    padding: .45rem 1.2rem;
+    font-weight: 500;
+}
+.btn-af-outline:hover { background: var(--af-pink); color: #fff; }
+.btn-primary { background: var(--af-pink); border-color: var(--af-pink); }
+.btn-primary:hover { background: var(--af-pink-dark); border-color: var(--af-pink-dark); }
+
+/* ---------- Hero / Carousel ---------- */
+.af-hero-slide {
+    height: 440px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 4rem;
+    color: #fff;
+}
+.af-hero-slide h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    font-size: 2.6rem;
+}
+.af-hero-slide p { font-size: 1.1rem; max-width: 420px; }
+.af-hero-text { max-width: 520px; }
+.carousel-indicators [data-bs-target] { background-color: #fff; }
+
+/* ---------- Judul bagian ---------- */
+.af-section-title {
+    text-align: center;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    color: var(--af-pink-dark);
+}
+.af-section-sub { text-align: center; color: #8a6a7b; margin-bottom: 2rem; }
+
+/* ---------- Kartu produk ---------- */
+.af-card {
+    border: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(190, 24, 93, .08);
+    transition: transform .25s, box-shadow .25s;
+    height: 100%;
+}
+.af-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(190, 24, 93, .18);
+}
+.af-card img { width: 100%; height: 260px; object-fit: cover; }
+.af-noimg {
+    height: 260px;
+    background: var(--af-pink-soft);
+    color: var(--af-pink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+.af-card .card-title a {
+    color: var(--af-text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.af-card .card-title a:hover { color: var(--af-pink); }
+.af-price { color: var(--af-pink-dark); font-weight: 700; font-size: 1.15rem; }
+
+/* ---------- Footer ---------- */
+.af-footer {
+    background: linear-gradient(135deg, #be185d, #ec4899);
+    color: #fff;
+    margin-top: 3rem;
+    padding: 2.5rem 0 1rem;
+}
+.af-footer a { color: #ffe4f1; text-decoration: none; }
+.af-footer a:hover { color: #fff; text-decoration: underline; }
+.af-footer h5 { font-family: 'Playfair Display', Georgia, serif; }
+.af-footer .af-copy { border-top: 1px solid rgba(255, 255, 255, .3); margin-top: 1.5rem; padding-top: 1rem; }

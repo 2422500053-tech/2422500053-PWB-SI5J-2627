@@ -50,3 +50,37 @@ $route['administrator/kota']['GET'] = 'Kota2422500053_controller/index';
 $route['administrator/kota/tambah']['POST'] = 'Kota2422500053_controller/tambah';
 $route['administrator/kota/ubah/(:num)']['POST'] = 'Kota2422500053_controller/ubah/$1';
 $route['administrator/kota/hapus/(:num)']['POST'] = 'Kota2422500053_controller/hapus/$1';
+
+#pelanggan
+$route['login'] = 'pelanggan_controller/login';
+$route['register'] = 'pelanggan_controller/register';  
+$route['logout'] = 'pelanggan_controller/logout'; 
+$route['profil'] = 'pelanggan_controller/profil';
+
+#ecom
+$route['produk'] = 'produk_controller/detail';
+$route['produk/(:num)'] = 'produk_controller/detail/$1';
+
+#Keranjang
+$route['keranjang'] = 'keranjang_controller/index';
+$route['keranjang/tambah'] = 'keranjang_controller/tambah';
+$route['keranjang/ubah'] = 'keranjang_controller/ubah_keranjang';
+$route['keranjang/hapus'] = 'keranjang_controller/hapus_produk_keranjang';
+
+#Pesanan
+$route['pesanan'] = 'pesanan_controller/index';
+$route['pesanan/tambah'] = 'pesanan_controller/tambah_pesanan';
+
+#Pembayaran sisi pelanggan
+$route['pembayaran/(:num)'] = 'pembayaran_controller/index/$1';
+
+#Pesanan sisi admin
+$route['admin/pesanan'] = 'administrator/admin_pesanan_controller/index';
+$route['admin/pesanan/cetak/(:num)'] = 'administrator/admin_pesanan_controller/cetak_struk/$1';
+
+$route['admin/pesanan/input-kirim/(:num)'] = 'administrator/admin_pesanan_controller/input_pengiriman/$1';
+$route['admin/pesanan/data-kirim/(:num)']  = 'administrator/admin_pesanan_controller/data_kirim/$1';
+$route['admin/pesanan/cetak-kirim/(:num)'] = 'administrator/admin_pesanan_controller/cetak_kirim/$1';
+
+# Laporan Admin
+$route['admin/laporan'] = 'Admin_laporan_controller/index';

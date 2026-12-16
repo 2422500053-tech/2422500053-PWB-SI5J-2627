@@ -66,6 +66,17 @@
               </li>
             </ul>
           </li>
+              <li class="nav-item">
+            <a href="<?= base_url('admin/pesanan') ?>" class="nav-link">
+              <i class="nav-icon fas fa-shopping-cart"></i>
+              <p>Pesanan</p>
+            </a>
+             <li class="nav-item">
+            <a href="<?= base_url('admin/laporan') ?>" class="nav-link">
+              <i class="nav-icon fas fa-chart-line"></i>
+              <p>Laporan</p>
+            </a>
+          </li>
           <li class="nav-item">
             <a href="<?= base_url('admin/logout') ?>" class="nav-link">
               <i class="nav-icon fas fa-th"></i>
